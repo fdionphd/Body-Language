@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-08-07
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398679
 **Subject:** Consciousness Studies
@@ -208,7 +208,7 @@ The paper explores Applied Integration, demonstrating how the detection of "Pre-
 - Damasio, A. R. (1999). *The feeling of what happens: Body and emotion in the making of consciousness*. Harcourt Brace.
 - Ekman, P., & Friesen, W. V. (1969). The repertoire of nonverbal behavior: Categories, origins, usage, and coding. *Semiotica, 1*(1), 49–98.
 - Freud, S. (2015). *Jokes and their relation to the unconscious*. Dover Publications. (Original work published 1905)
-- F. Dion, Ph.D. (2024). *[Body Language](https://doi.org/10.5281/zenodo.18398679)*. TUOS Press.
+- Dion Fryson, Ph.D. (2024). *[Body Language](https://doi.org/10.5281/zenodo.18398679)*. TUOS Press.
 - Goffman, E. (1959). *The presentation of self in everyday life*. Doubleday Anchor.
 - Grubb, C. A. (2012). *Hostage negotiation: The tactical imperative*. CRC Press.
 - Hammond, D. C. (2011). What is neurofeedback: An update. *Journal of Neurotherapy, 15*(3), 189–216.
@@ -224,4 +224,4 @@ The paper explores Applied Integration, demonstrating how the detection of "Pre-
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *Body Language*. TUOS Press. DOI: [10.5281/zenodo.18398679](https://doi.org/10.5281/zenodo.18398679). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *Body Language*. TUOS Press. DOI: [10.5281/zenodo.18398679](https://doi.org/10.5281/zenodo.18398679). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
